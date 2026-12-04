@@ -1,0 +1,38 @@
+=================================================================
+  THE HOLLOW v8.0 MEGA EDITION — REWORK REALISTA + IA Q-LEARNING
+=================================================================
+
+1. IA INTERNA DE VERDADE (HollowBrain — Q-Learning + Perfil Psicologico):
+   - Aprende a base real, baus, fornalhas, camada favorita de mineracao e
+     pontos de rota frequentes (waypoints) de cada jogador.
+   - Classifica automaticamente o perfil psicologico do jogador:
+     * Curioso (vai investigar os vestigios)
+     * Cauteloso (checa as costas com frequencia e recua para a base)
+     * Desconfiado (comenta no chat / verifica baus e portas)
+     * Impassivel (ignora sinais sonoros, exigindo vestigios fisicos)
+   - Atualiza a Q-Table individual a cada evento com base na reacao real
+     do jogador nos 15 segundos seguintes e salva tudo em YAML.
+   - Inspecione com: /hollow ai [jogador] e /hollow map [jogador]
+
+2. OS 14 VESTIGIOS REALISTAS (ZERO JUMPSCARES / ZERO CAOS):
+   * footsteps    -> 3 passos baixos no material real; param se voce olhar
+   * torches      -> Remove 1-2 tochas fora do seu campo de visao
+   * door         -> Abre ou fecha uma porta da base de costas
+   * mimic_mine   -> Eco abafado de picareta atras da parede da caverna
+   * tunnel       -> Galeria 2x2 escavada atras da parede com tocha redstone
+   * animals      -> Animais congelam juntos encarando a floresta
+   * trees        -> Remove folhas de arvores a distancia (troncos pelados)
+   * sign_trace   -> Deixa uma placa envelhecida na trilha/caverna
+   * crop_trample -> Pegadas na plantacao ou trilha curta rumo a mata
+   * pyramid      -> Pequena piramide 3x3 de areia fora de visao
+   * chest_swap   -> Troca 2 slots de lugar no bau quando voce esta longe
+   * furnace_ash  -> Acende brevemente uma fornalha da base com 1 graveto
+   * window_peek  -> Vulto do lado de fora da janela da base a noite
+   * watcher      -> Silhueta longe na neblina que some no instante em que
+                     voce olha na direcao dela (sem som e sem particulas)
+
+3. MENSAGEM BUGADA MANUAL:
+   - /hollow fakejoin <entrou|saiu|ciclo> [jogador|all]
+
+4. RESOURCE PACK (TheHollow-ResourcePack.zip):
+   - SHA-1: d5bf2157e4b7acbb9aea181e41bad129d6847a7c

@@ -1,0 +1,15 @@
+name: TheHollow
+version: 8.0
+main: com.thehollow.TheHollowPlugin
+api-version: '1.21'
+authors: [botyrafa28]
+commands:
+  hollow:
+    description: IA comportamental e vestigios sutis do TheHollow
+    usage: /hollow help
+    aliases: [th]
+    permission: hollow.admin
+permissions:
+  hollow.admin:
+    description: Acesso administrativo ao TheHollow
+    default: op

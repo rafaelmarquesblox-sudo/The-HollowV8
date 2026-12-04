@@ -1,0 +1,30 @@
+# TheHollow v8.0 Mega Edition - Observacao Realista & IA Q-Learning
+settings:
+  immune:
+    - "SeuNomeAqui"
+  intensity: 1.0
+  base-interval-seconds: 95
+  allow-world-traces: true
+  give-books-automatically: true
+
+ai:
+  learning-rate: 0.25
+  exploration-rate: 0.20
+  observation-window-seconds: 15
+
+resource-pack:
+  enabled: false
+  url: ""
+  sha1: "d5bf2157e4b7acbb9aea181e41bad129d6847a7c"
+
+levels:
+  1: 25
+  2: 90
+  3: 240
+  4: 480
+  5: 780
+  6: 1200
+  7: 1800
+  8: 2500
+  9: 3600
+  10: 6000

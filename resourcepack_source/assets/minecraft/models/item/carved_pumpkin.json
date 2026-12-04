@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carved_pumpkin",
+  "overrides": [
+    { "predicate": { "custom_model_data": 7010 }, "model": "thehollow:item/watcher_mask" }
+  ]
+}
