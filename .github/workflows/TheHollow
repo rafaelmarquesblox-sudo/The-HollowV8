@@ -9,18 +9,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           java-version: '21'
           distribution: 'temurin'
+          cache: maven
       - name: Build with Maven
-        run: |
-          POM_PATH=$(find . -maxdepth 3 -name "pom.xml" | head -n 1)
-          mvn -B package --file "$POM_PATH"
+        run: mvn -B package --file pom.xml
       - name: Upload Plugin JAR
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
-          name: TheHollow-7.0
-          path: "**/target/TheHollow-8.0.jar"
+          name: TheHollow-Plugin
+          path: target/*.jar
